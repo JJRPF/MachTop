@@ -1,0 +1,11 @@
+[package]
+name = "machtop"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+machtui = { path = "../MachTUI" }
+tokio = { version = "1.50.0", features = ["full"] }
+sysinfo = "0.38.4"
+crossterm = "0.27"
+rand = "0.10"
